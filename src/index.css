@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+html { scroll-behavior: smooth; }
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background: radial-gradient(1200px 600px at 20% 10%, rgba(245, 158, 11, 0.15), transparent 60%),
+              radial-gradient(900px 500px at 80% 20%, rgba(168, 85, 247, 0.10), transparent 55%),
+              #05050a;
+  color: rgba(255,255,255,0.92);
+}
+
+/* petite scrollbar sympa */
+*::-webkit-scrollbar { width: 10px; height: 10px; }
+*::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.12); border-radius: 999px; }
+*::-webkit-scrollbar-track { background: rgba(255,255,255,0.04); }
